@@ -1,0 +1,28 @@
+body {
+  margin: 0;
+  background: #faf7ff;
+  color: #21152f;
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.7;
+}
+
+.post {
+  width: min(760px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 64px 0;
+}
+
+.eyebrow,
+.date {
+  color: #7c3aed;
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+h1 {
+  font-size: clamp(2.2rem, 7vw, 4rem);
+  line-height: 1.05;
+}
+
+a { color: #5b21b6; }

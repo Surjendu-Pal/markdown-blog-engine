@@ -1,0 +1,10 @@
+{
+  "scripts": {
+    "build": "node src/build.js",
+    "dev": "node --watch src/build.js"
+  },
+  "dependencies": {
+    "marked": "latest"
+  },
+  "devDependencies": {}
+}
